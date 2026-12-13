@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/vs/", // 将 'vs' 替换为你的仓库名称
+  base: "./", // 兼容根路径 (Cloudflare Pages) 与子路径 (GitHub Pages)
   // build: {
   //   outDir: 'dist',
   //   assetsDir: 'assets',
